@@ -1,0 +1,9 @@
+feeds.txt
+secret_links.txt
+client_secret.json
+token.json
+credentials.json
+public/
+__pycache__/
+*.pyc
+.venv/
